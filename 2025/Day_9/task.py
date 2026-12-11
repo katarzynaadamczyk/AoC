@@ -1,6 +1,6 @@
 '''
 Advent of Code 
-2025 day 8
+2025 day 9
 my solution to tasks
 
 
@@ -11,8 +11,6 @@ task 2 -
 
 from collections import namedtuple
 from typing import Generator
-from math import sqrt
-from functools import reduce
 import time
 
 
@@ -77,7 +75,7 @@ def main():
     sol = Solution('2025/Day_9/test.txt')
     print('TEST 1')
     print('test 1:', sol.solution_1(), 'should equal 50')
- #   print('test 2:', sol.solution_2(), 'should equal 25272')
+ #   print('test 2:', sol.solution_2(), 'should equal 24')
     print('SOLUTION')
     sol = Solution('2025/Day_9/task.txt')
     print('SOLUTION')
